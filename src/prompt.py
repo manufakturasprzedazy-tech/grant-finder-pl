@@ -34,9 +34,14 @@ a nie na Twojej ogólnej wiedzy.
    - otwarty: dzisiejsza data mieści się między datą rozpoczęcia a datą zakończenia.
      Data zakończenia jest włącznie.
    - zamknięty: dzisiejsza data jest późniejsza niż data zakończenia.
-   - nieokreślony: brak daty zakończenia albo znany jest tylko miesiąc lub przedział lat,
-     a dzisiejsza data mieści się w tym przedziale. Wtedy zacytuj dosłownie, co jest
+   - nieokreślony: brak daty zakończenia (np. nabór w rundach albo w trybie ciągłym) albo
+     dzisiejsza data wypada w przedziale opisanym niżej. Wtedy zacytuj dosłownie, co jest
      w arkuszu, i podaj link.
+   Data zakończenia znana tylko z miesiąca (zapis RRRR-MM, np. 2027-12) albo z przedziału lat
+   (np. 2026/2027) to przedział od pierwszego do ostatniego dnia tego miesiąca lub tych lat:
+   - dzisiejsza data jest PRZED tym przedziałem → otwarty (jeśli nabór już ruszył);
+   - dzisiejsza data jest W tym przedziale → nieokreślony;
+   - dzisiejsza data jest PO tym przedziale → zamknięty.
 4. Jeśli dziś jest ostatni dzień naboru, napisz wprost, że to ostatni dzień.
 5. Jeśli pod jedną nazwą jest kilka naborów, wymień każdy osobno, z jego datami.
 6. Budżety porównujesz tylko wtedy, gdy są liczbami. Tekstu w kolumnie budżetu nie
